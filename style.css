@@ -1,0 +1,97 @@
+
+@font-face {
+    font-family: outfit;
+    src: url(assets/fonts/outfit/Outfit-VariableFont_wght.ttf);
+    font-weight: 100 800;
+}
+@font-face {
+    font-family: Young;
+    src: url(assets/fonts/young-serif/YoungSerif-Regular.ttf);
+    font-weight: 100 800;
+}
+
+body {
+    background-color: hsl(30, 54%, 90%);
+    line-height: 30px;
+    font-family: outfit,sans-serif;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+main {
+
+    border-radius: 10px;
+    max-width: 400px;
+    padding: 4vh;
+    background-color: white;
+}
+
+img {
+    border-radius: 10px;
+}
+
+h1 {
+    font-family: Young, sans-serif;
+}
+
+h2 {
+    color: hsl(14, 45%, 36%);
+    font-family: Young,sans-serif;
+}
+
+li::marker {
+    color: hsl(14, 45%, 36%);
+    font-weight: bold;
+}
+
+p {
+    line-height: 20px;
+}
+section {
+    border-radius: 10px;
+    padding: 10px;
+    background-color: hsl(330, 100%, 98%);
+}
+
+span {
+    font-weight: bold;
+}
+
+ol li {
+    line-height: 20px;
+    padding-bottom: 10px;
+}
+
+.table {
+    width: 70%;
+    display: flex;
+    justify-content: space-between;
+}
+
+.table>ul {
+    list-style-type: none;
+    padding: 10px;
+}
+
+.table ul:last-child {
+    font-weight: bold;
+    color: hsl(14, 45%, 36%);
+}
+
+h3 {
+    color: hsl(14, 45%, 36%);
+    margin-bottom: 0;
+}
+
+@media (max-width: 480px) {
+  body {
+    font-size: 14px;
+    margin: 0;
+  }
+
+  main {
+    border-radius: 0;
+  }
+}
